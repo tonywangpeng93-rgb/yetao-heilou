@@ -1,0 +1,7 @@
+{
+  "description": "夜逃黑楼",
+  "compileType": "game",
+  "appid": "touristappid",
+  "projectname": "yetao-heilou",
+  "setting": { "urlCheck": true, "es6": true, "enhance": true, "postcss": false, "minified": true }
+}
